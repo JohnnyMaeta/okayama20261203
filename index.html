@@ -291,7 +291,7 @@ C：見たままを説明しているだけで、工夫が見られない</code>
 <section class="step" id="reflect">
   <h2>今日の振り返り</h2>
   <p class="what">帰ってからで構いません。声で吹き込んでも、文字で打っても構いません。</p>
-  <p><span class="pending" id="ref-pending">振り返りのリンクは、当日ここに表示します</span><a class="btnlink big" id="lnk-reflect" href="#" style="display:none">振り返りを入れる</a></p>
+  <p><span class="pending" id="ref-pending">振り返りのリンクは、当日ここに表示します</span><a class="btnlink big" id="lnk-reflect" href="#" style="display:none">スーパー記録くんneo2で振り返りを入れる</a></p>
 </section>
 
 <div class="cta">
@@ -313,7 +313,7 @@ C：見たままを説明しているだけで、工夫が見られない</code>
   // 当日までに差し替えるURL（空のままなら「当日表示します」の枠が出る）
   var RECORD_URL = "https://script.google.com/macros/s/AKfycbx9ckesaH03gAdnhxVDtIAZHbSB_7l2RPGNuJ2EQ6AgahELB9wsu03nAboq8yFrEnSgNw/exec";    // 録音する道具（スーパー記録くんneo2）
   var NOTEBOOK_URL = "";  // 「俳句の助言」ノートブック
-  var REFLECT_URL = "";   // 振り返り
+  var REFLECT_URL = "https://script.google.com/macros/s/AKfycbx9ckesaH03gAdnhxVDtIAZHbSB_7l2RPGNuJ2EQ6AgahELB9wsu03nAboq8yFrEnSgNw/exec";   // 振り返り（スーパー記録くんneo2）
   [["lnk-record","rec-pending",RECORD_URL],["lnk-notebook","nb-pending",NOTEBOOK_URL],["lnk-reflect","ref-pending",REFLECT_URL]].forEach(function (t) {
     var a = document.getElementById(t[0]), p = document.getElementById(t[1]);
     if (a && t[2]) { a.href = t[2]; a.target = "_blank"; a.rel = "noopener"; a.style.display = ""; if (p) p.style.display = "none"; }
